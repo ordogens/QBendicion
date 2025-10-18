@@ -1,3 +1,96 @@
-<div  class="w-full h-full bg-[#ccc]">
-    <h1>work space</h1>
+<div class="w-full h-full bg-[#ccc] flex flex-col items-center">
+  <p class="text-4xl font-bold flex flex-col gap-2 text-center">
+    Encuentranos
+    <span class="text-sm font-normal"
+      >Visítanos o pide a domicilio. Estamos aquí para servirte</span
+    >
+  </p>
+  <section class="w-full h-full flex">
+    <article class="w-1/2 flex justify-center items-center">
+      <div class="informacion w-[35rem] h-[30rem] bg-white rounded-xl flex flex-col justify-around">
+        <p class="font-bold text-3xl">Información de contacto</p>
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center gap-2">
+            <lucide-angular
+              [img]="mapPin"
+              size="30"
+              color="#D62828"
+              class="bg-red-300 w-10 h-10 rounded-sm"
+            ></lucide-angular>
+
+            <p class="flex flex-col">
+              <strong>Dirección</strong>
+              <span>Av. Principal 123, Centro</span>
+              <span>Ciudad, Estado 12345</span>
+            </p>
+          </div>
+          <div class="flex items-center gap-2">
+            <lucide-angular
+              [img]="phone"
+              size="30"
+              color="#D62828"
+              class="bg-red-300 w-10 h-10 rounded-sm"
+            ></lucide-angular>
+
+            <p class="flex flex-col">
+              <strong>Teléfono</strong>
+              <span>+1 (555) 123-4567</span>
+              <span>+1 (555) 987-6543</span>
+            </p>
+          </div>
+          <div class="flex items-center gap-2">
+            <lucide-angular
+              [img]="clock4"
+              size="30"
+              color="#D62828"
+              class="bg-red-300 w-10 h-10 rounded-sm"
+            ></lucide-angular>
+
+            <p class="flex flex-col">
+              <strong>Horario</strong>
+              <span>Lunes - Viernes: 10:00 AM - 11:00 PM</span>
+              <span>Sábado - Domingo: 9:00 AM - 12:00 AM</span>
+            </p>
+          </div>
+        </div>
+        <div class="w-full flex justify-center">
+          <button class="w-[35rem] bg-[#D62828] h-10 rounded-md">
+            <strong> Como llegar</strong>
+          </button>
+        </div>
+      </div>
+    </article>
+    <!-- map -->
+    <article class="w-1/2 flex justify-center items-center">
+      <div class="map w-[35rem] h-[30rem] bg-amber-50 rounded-xl">
+        <iframe
+          frameborder="0"
+          scrolling="no"
+          marginheight="0"
+          marginwidth="0"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-75.683683%2C4.532875%2C-75.663683%2C4.552875&layer=mapnik&marker=4.542875%2C-75.673683"
+          style="border: 1px solid #ccc"
+        ></iframe>
+      </div>
+    </article>
+  </section>
 </div>
+
+<style>
+  .informacion {
+    padding: 1rem;
+    box-shadow: 0 0 5px 1px #d62828;
+  }
+
+  .map {
+    padding: .5rem;
+    background: #fff;
+    box-shadow: 0 0 5px 1px #d62828;
+  }
+
+  iframe {
+    border-radius: 12px;
+    width: 100%;
+    height: 100%;
+  }
+</style>
