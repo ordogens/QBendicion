@@ -1,0 +1,68 @@
+<!-- Principal -->
+<div class="w-full h-full bg-[#ccc] flex items-center flex-col overflow-y-scroll">
+  <p class="text-4xl font-bold">Carnes</p>
+
+  <!-- contenedor de las cartas -->
+  <article class="flex w-full h-[50vh] justify-center gap-8 items-center">
+    <!-- contenedor de la card -->
+    <div class="w-[20%] h-[90%] rounded-md sh" *ngFor="let dato of asados; let i = index">
+      <img class="rounded-t-md h-[58%] w-full" [src]="dato.image" [alt]="dato.name" />
+      <div class="PA">
+        <h3 class="font-bold">{{ dato.name }}</h3>
+        <div class="text-sm">
+          {{ dato.description }}
+        </div>
+        <div class="font-bold text-xl">${{ dato.price }}</div>
+      </div>
+    </div>
+  </article>
+  
+  <p class="text-4xl font-bold">Arepas</p>
+  <!-- arepas -->
+  <!-- contenedor de las cartas -->
+  <article class="flex w-full h-[60vh] justify-center gap-8 items-center">
+    <!-- contenedor de la card -->
+    <div class="w-[20%] h-[90%] rounded-md sh" *ngFor="let dato of arepas; let i = index">
+      <img class="rounded-t-md h-[58%] w-full" [src]="dato.image" [alt]="dato.name" />
+      <div class="PA">
+        <h3 class="font-bold">{{ dato.name }}</h3>
+        <div class="text-sm">
+          {{ dato.description }}
+        </div>
+        <div class="font-bold text-xl">${{ dato.price }}</div>
+      </div>
+    </div>
+  </article>
+
+  <p class="text-4xl font-bold">Platanos</p>
+  <!-- platanos -->
+  <!-- contenedor de las cartas -->
+  <article class="flex w-full h-[55vh] justify-center gap-8 items-center">
+    <!-- contenedor de la card -->
+    <div class="w-[20%] h-[90%] rounded-md sh" *ngFor="let dato of platanos; let i = index">
+      <img class="rounded-t-md h-[58%] w-full" [src]="dato.image" [alt]="dato.name" />
+      <div class="PA">
+        <h3 class="font-bold">{{ dato.name }}</h3>
+        <div class="text-sm">
+          {{ dato.description }}
+        </div>
+        <div class="font-bold text-xl">${{ dato.price }}</div>
+      </div>
+    </div>
+  </article>
+</div>
+
+<style>
+  .sh {
+    box-shadow: 0px 0px 10px 1px;
+    transition: all 0.3s ease-in-out;
+  }
+  .PA {
+    padding: 0.5rem;
+  }
+  .sh:hover {
+    box-shadow: 0px 0px 10px 2px #d62828;
+    scale: calc(1.02);
+    cursor: pointer;
+  }
+</style>

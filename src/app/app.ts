@@ -1,15 +1,18 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Menu } from './menu/menu';
-import { Main } from './main/main';
+import { Header } from './header/header';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Menu, Main],
+  imports: [ Menu, Header, RouterOutlet],
   template:`
     <div class="w-full h-full flex bg-gray-300">
       <app-menu />
-      <app-main />
+      <div class="w-[90vw] h-[90vh] bg-[#ccc]">
+        <app-header />
+        <router-outlet />
+      </div>
     </div>
     `,
   styles:``

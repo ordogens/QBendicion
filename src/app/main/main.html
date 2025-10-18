@@ -1,1 +1,61 @@
-<p>main works!</p>
+<!-- contenido del home -->
+<div class="w-full h-full flex">
+  <div class="w-1/2 h-[90vh] bg-[#ccc]">
+    <p class="P font-bold text-6xl text-center">
+      ¡Con el toque bendito
+      <span class="P font-bold text-6xl text-[#D62828]">que te encanta!</span>
+    </p>
+    <p class="PP w-150 text-2xl">
+      En Q'Bendición transformamos las carnes, arepas y plátanos en momentos irresistibles. Ven y
+      prueba lo que todos llaman una verdadera delicia hecha con amor.
+    </p>
+
+    <!-- recomendaciones -->
+    <article class="w-[30vw] h-30 flex justify-between items-center R">
+      <section class="flex flex-col items-center">
+        <p class="text-3xl text-[#D62828] font-bold">30min</p>
+        <p>Entrega promedio</p>
+      </section>
+      <section class="flex flex-col items-center">
+        <p class="flex text-3xl text-[#D62828] font-bold items-center">
+          20<lucide-angular [img]="PlusIcon" size="30" color="#D62828"></lucide-angular>
+        </p>
+        <p>Productos</p>
+      </section>
+      <section class="flex flex-col items-center">
+        <p class="flex text-3xl text-[#D62828] font-bold items-center">
+          4.8 <lucide-angular [img]="FileIcon" size="25" color="#D62828"></lucide-angular>
+        </p>
+        <p>calificaciones</p>
+      </section>
+    </article>
+  </div>
+
+  <!-- div de la imagen -->
+  <div class="w-1/2 h-[90vh] bg-[#ccc] flex justify-center">
+    <img src="arepas.png" alt="Arepas" class="w-130 h-130 rounded-[20px]" />
+  </div>
+</div>
+
+<style>
+  .R {
+    margin-top: 3rem;
+    margin-left: 1rem;
+  }
+
+  img {
+    margin-top: 2rem;
+    box-shadow: 0px 0px 10px 2px;
+  }
+  .P {
+    font-family: 'Lobster';
+    margin-top: 2rem;
+    width: 100%;
+  }
+
+  .PP {
+    margin-top: 5rem;
+    font-family: 'Nunito', sans-serif;
+    margin-left: 1rem;
+  }
+</style>

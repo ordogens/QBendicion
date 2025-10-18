@@ -1,0 +1,246 @@
+export type PapaCrazyAPI = {
+  salchipapas: Food[];
+  hamburguesas: Food[];
+  hot_dogs: Food[];
+  mazorcada: Food[];
+};
+
+export type Food = {
+  name: string;
+  description: string[];
+  price: number;
+  image: string;
+};
+
+export const data: PapaCrazyAPI = {
+  salchipapas: [
+    {
+      name: 'Crazy Clásica',
+      description: [
+        'Base de papa criolla 150g',
+        'salchicha mixta',
+        'queso gratinado',
+        'huevo de codorniz',
+        'salsas al gusto',
+      ],
+      price: 9000,
+      image: '/public/images/clasica.jpg',
+    },
+    {
+      name: 'Crazy Maicitos',
+      description: [
+        'Base de papa criolla 250g',
+        'salchicha mixta 50g',
+        'queso gratinado',
+        'maíz',
+        'huevo de codorniz',
+        'salsa al gusto',
+      ],
+      price: 14000,
+      image: '/public/images/maicitos.jpg',
+    },
+    {
+      name: 'Crazy Maduritos',
+      description: [
+        'Base de papa criolla 250g',
+        'salchicha mixta',
+        'queso gratinado',
+        'maduro',
+        'huevo de codorniz',
+        'salsa al gusto',
+      ],
+      price: 15000,
+      image: '/public/images/maduritos.jpg',
+    },
+    {
+      name: 'Crazy Full',
+      description: [
+        'Base de papa criolla',
+        'salchicha mixta',
+        'trozos de carne',
+        'pollo',
+        'chorizo',
+        'costilla',
+        'queso gratinado',
+        'maíz',
+        'tocineta',
+        'huevo de codorniz',
+        'ripio de papas',
+        'salsas al gusto',
+      ],
+      price: 20000,
+      image: '/public/images/crazyfull.jpg',
+    },
+    {
+      name: 'Crazy Ranchera',
+      description: [
+        'Base de papa criolla 250g',
+        'salchicha ranchera premium 120g',
+        'trozos de costilla',
+        'queso gratinado',
+        'maíz',
+        'huevo de codorniz',
+        'salsa al gusto',
+      ],
+      price: 21000,
+      image: '/public/images/crazyranchera1.jpg',
+    },
+    {
+      name: 'Crazy Maxy',
+      description: [
+        'Base de papa criolla',
+        'salchicha mixta',
+        'trozos de carne',
+        'pollo',
+        'chorizo',
+        'costilla',
+        'queso gratinado',
+        'maíz',
+        'tocineta',
+        'nuggets',
+        'maduro',
+        'huevo de codorniz',
+        'ripio de papa',
+        'salsas al gusto',
+      ],
+      price: 24000,
+      image: '/public/images/crazymaxy.jpg',
+    },
+    {
+      name: 'Crazy Mechada',
+      description: [
+        'Base de papa criolla 250g',
+        'salchicha mixta 70g',
+        'pollo mechado',
+        'carne mechada',
+        'trozos de chorizo',
+        'guacamole',
+        'pico de gallo',
+        'huevo de codorniz',
+        'salsas al gusto',
+      ],
+      price: 27000,
+      image: '/public/images/crazymechada1.jpg',
+    },
+    {
+      name: 'Crazy Mega',
+      description: [
+        'Base de papa criolla',
+        'salchicha mixta',
+        'trozos de carne',
+        'pollo',
+        'chorizo',
+        'costilla',
+        'queso gratinado',
+        'maíz',
+        'tocineta',
+        'nuggets',
+        'maduro',
+        'huevo de codorniz',
+        'ripio de papa',
+        'salsas al gusto',
+      ],
+      price: 35000,
+      image: '/public/images/crazymega1.jpg',
+    },
+  ],
+  hamburguesas: [
+    {
+      name: 'Hamburguesa Crazy Clásica',
+      description: [
+        'Pan',
+        'carne 80g',
+        'queso',
+        'tocineta',
+        'huevo de codorniz',
+        'vegetales',
+        'papa criolla',
+        'salsas al gusto',
+      ],
+      price: 10000,
+      image: '/public/images/hamburguesa1-2.jpg',
+    },
+    {
+      name: 'Hamburguesa Crazy Ranchera',
+      description: [
+        'Pan bimbo',
+        'carne',
+        'doble queso',
+        'tocineta',
+        'salchicha ranchera',
+        'huevo de codorniz',
+        'vegetales',
+        'papa criolla',
+        'salsas al gusto',
+      ],
+      price: 15000,
+      image: '/public/images/hamburguesa2-2.jpg',
+    },
+    {
+      name: 'Hamburguesa Crazy Full',
+      description: [
+        'Pan bimbo',
+        'doble carne',
+        'vegetales',
+        'doble tocineta',
+        'queso fundido',
+        '4 huevos de codorniz',
+        'criollita',
+        'salsas al gusto',
+      ],
+      price: 18000,
+      image: '/public/images/hamburguesa3-2.jpg',
+    },
+  ],
+  hot_dogs: [
+    {
+      name: 'Perro Crazy Clásico',
+      description: [
+        'Pan bimbo artesanal',
+        'salchicha zenú',
+        'cebolla caramelizada',
+        'ripio de papa',
+        'gratinado',
+        'tocineta',
+        'huevo de codorniz',
+        'adicional de criolla',
+      ],
+      price: 9000,
+      image: '/public/images/perro1.jpg',
+    },
+    {
+      name: 'Perro Crazy Ranchero',
+      description: [
+        'Pan bimbo',
+        'doble ranchera premium',
+        'doble queso fundido',
+        'maíz dulce',
+        'tocineta',
+        'doble huevo de codorniz',
+        'cebolla caramelizada',
+        'salsas al gusto',
+      ],
+      price: 14000,
+      image: '/public/images/perro2-2.jpg',
+    },
+  ],
+  mazorcada: [
+    {
+      name: 'Crazy Mazorcada',
+      description: [
+        'Papa criolla',
+        'pollo mechado',
+        'trozos de carne de cerdo',
+        'costilla',
+        'chorizo',
+        'ripio de papa',
+        'queso fundido',
+        'maíz dulce',
+        'huevo de codorniz',
+        'salsa al gusto',
+      ],
+      price: 22000,
+      image: '/public/images/mazorcada1-1.jpg',
+    },
+  ],
+};
